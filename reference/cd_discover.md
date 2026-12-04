@@ -60,5 +60,5 @@ if (requireNamespace("pcalg", quietly = TRUE)) {
 #>   status    : ok
 #>   variables : 6 (x1, x2, x3, x4, x5, x6)
 #>   edges     : 7 directed, 0 undirected
-#>   runtime   : 0.00973s
+#>   runtime   : 0.00972s
 ```

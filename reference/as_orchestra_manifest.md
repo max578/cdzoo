@@ -60,7 +60,7 @@ as_orchestra_manifest(cd_result(graph = g, method = "demo",
 #>  @ run_id            : chr "cdzoo-ca3ace1de21f"
 #>  @ method            : chr "cdzoo:demo"
 #>  @ seed              : int NA
-#>  @ params            :'data.frame':  1 obs. of  3 variables:
+#>  @ params            : 'data.frame': 1 obs. of  3 variables:
 #>  .. $ from: chr "x1"
 #>  .. $ to  : chr "x2"
 #>  .. $ type: chr "-->"
@@ -84,7 +84,7 @@ as_orchestra_manifest(cd_result(graph = g, method = "demo",
 #>  ..  ..$ p           : int 2
 #>  .. - attr(*, "class")= chr "manifest_summary"
 #>  @ consumed_manifests: list()
-#>  @ metadata          :List of 11
+#>  @ metadata          : List of 11
 #>  .. $ derived     : logi FALSE
 #>  .. $ method      : chr "demo"
 #>  .. $ family      : chr "constraint"
@@ -99,6 +99,6 @@ as_orchestra_manifest(cd_result(graph = g, method = "demo",
 #>  ..  .. ..$ : chr [1:2] "x1" "x2"
 #>  .. $ agreement   : NULL
 #>  .. $ alternatives: list()
-#>  @ timestamp         : POSIXct[1:1], format: "2026-10-29 03:52:17"
+#>  @ timestamp         : POSIXct[1:1], format: "2026-12-04 02:09:24"
 #>  @ data_hash         : chr "sha256:ca3ace1de21fa2244d2d5239265d0b32abb70dbb1437d3a3d5f352cce5b902cd"
 ```
