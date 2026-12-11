@@ -99,6 +99,6 @@ as_orchestra_manifest(cd_result(graph = g, method = "demo",
 #>  ..  .. ..$ : chr [1:2] "x1" "x2"
 #>  .. $ agreement   : NULL
 #>  .. $ alternatives: list()
-#>  @ timestamp         : POSIXct[1:1], format: "2026-12-04 02:09:24"
+#>  @ timestamp         : POSIXct[1:1], format: "2026-12-11 06:47:45"
 #>  @ data_hash         : chr "sha256:ca3ace1de21fa2244d2d5239265d0b32abb70dbb1437d3a3d5f352cce5b902cd"
 ```

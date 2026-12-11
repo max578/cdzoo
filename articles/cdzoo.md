@@ -114,7 +114,7 @@ res
 #>   status    : ok
 #>   variables : 6 (x1, x2, x3, x4, x5, x6)
 #>   edges     : 7 directed, 0 undirected
-#>   runtime   : 0.0346s
+#>   runtime   : 0.0333s
 head(cd_edges(res))
 #>   from to type
 #> 1   x1 x2  -->
@@ -413,14 +413,14 @@ bench <- cd_benchmark(
 
 | scenario | family | method | method_family | language | seed | status | skeleton_f1 | shd | orient_recall | runtime_s |
 |:---|:---|:---|:---|:---|---:|:---|---:|---:|---:|---:|
-| linear_gaussian | linear-Gaussian | pc_pcalg | constraint | R | 1 | ok | 1.000 | 3 | 0.571 | 0.011 |
-| linear_gaussian | linear-Gaussian | ges_pcalg | score | R | 1 | ok | 1.000 | 5 | 0.286 | 0.008 |
+| linear_gaussian | linear-Gaussian | pc_pcalg | constraint | R | 1 | ok | 1.000 | 3 | 0.571 | 0.010 |
+| linear_gaussian | linear-Gaussian | ges_pcalg | score | R | 1 | ok | 1.000 | 5 | 0.286 | 0.007 |
 | linear_gaussian | linear-Gaussian | pc_pcalg | constraint | R | 2 | ok | 1.000 | 0 | 1.000 | 0.006 |
 | linear_gaussian | linear-Gaussian | ges_pcalg | score | R | 2 | ok | 1.000 | 0 | 1.000 | 0.007 |
 | linear_bimodal | linear-multimodal | pc_pcalg | constraint | R | 1 | ok | 1.000 | 3 | 0.571 | 0.010 |
 | linear_bimodal | linear-multimodal | ges_pcalg | score | R | 1 | ok | 1.000 | 5 | 0.286 | 0.007 |
 | linear_bimodal | linear-multimodal | pc_pcalg | constraint | R | 2 | ok | 0.889 | 1 | 1.000 | 0.007 |
-| linear_bimodal | linear-multimodal | ges_pcalg | score | R | 2 | ok | 1.000 | 0 | 1.000 | 0.007 |
+| linear_bimodal | linear-multimodal | ges_pcalg | score | R | 2 | ok | 1.000 | 0 | 1.000 | 0.006 |
 
 cd_benchmark() over two methods, two scenarios, two seeds. {.table}
 
@@ -565,15 +565,15 @@ sessionInfo()
 #> [25] ggm_2.5.4           fastICA_1.2-8       withr_3.0.3        
 #> [28] cachem_1.1.0        yaml_2.3.12         otel_0.3.0         
 #> [31] parallel_4.6.2      tools_4.6.2         bdsmatrix_1.3-7    
-#> [34] corpcor_1.6.10      ggplot2_4.0.4       BiocGenerics_0.58.1
-#> [37] reticulate_1.47.0   png_0.1-9           vctrs_0.7.3        
+#> [34] corpcor_1.6.10      ggplot2_4.0.5       BiocGenerics_0.58.1
+#> [37] reticulate_1.47.0   png_0.1-9           vctrs_0.7.4        
 #> [40] R6_2.6.1            stats4_4.6.2        lifecycle_1.0.5    
 #> [43] fs_2.1.0            RBGL_1.88.0         clue_0.3-68        
-#> [46] ragg_1.5.2          cluster_2.1.8.3     pkgconfig_2.0.3    
+#> [46] ragg_1.6.0          cluster_2.1.8.3     pkgconfig_2.0.3    
 #> [49] desc_1.4.3          pkgdown_2.2.1       bslib_0.12.0       
 #> [52] gtable_0.3.6        proxymix_0.17.0     glue_1.8.1         
-#> [55] Rcpp_1.1.2          systemfonts_1.3.4   DEoptimR_1.2-2     
+#> [55] Rcpp_1.1.2          systemfonts_1.3.6   DEoptimR_1.2-2     
 #> [58] xfun_0.63           knitr_1.52          farver_2.1.2       
 #> [61] htmltools_0.5.9     igraph_2.3.4        labeling_0.4.3     
-#> [64] rmarkdown_2.32      compiler_4.6.2      S7_1.0.0
+#> [64] rmarkdown_2.32      compiler_4.6.2      S7_1.0.1
 ```
